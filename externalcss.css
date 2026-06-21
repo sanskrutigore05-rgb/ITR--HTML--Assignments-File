@@ -1,0 +1,31 @@
+p
+{
+    color:pink;
+    background-color:lightskyblue;
+
+}
+.firstdiv{
+        color:aqua;
+        font-family: Arial, Helvetica, sans-serif;
+        font-size:30px;
+        background-color: cadetblue;
+        margin: 90px;
+    
+}
+#seconddiv{
+    color:blueviolet;
+    font-size:100px;
+    margin-top:30px;
+    margin-left:50px;
+}
+.thirddiv{
+    text-align:center;
+    margin-bottom:30;
+}
+.Container{
+    color:antiquewhite;
+    width:100px;
+    height:40px;
+    border-radius:15px;
+
+}
